@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "681735568553",
+    "project_id": "madhani-fms-tablet",
+    "storage_bucket": "madhani-fms-tablet.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:681735568553:android:08cb75cc9358d75dd0fdb8",
+        "android_client_info": {
+          "package_name": "com.example.unix_id"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKZ72r5QQvnbDqUKn4B2dwvJYAbCrVB88"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
